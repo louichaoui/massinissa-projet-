@@ -3,24 +3,84 @@
 body {
     background-color:bisque;
     margin: 50px;
+    /*font-family: "century Gothic", Verdana, Geneva, Tahoma, sans-serif; => pour changer la police que le navigateur supporte 
+     *on peut trouver un exemple de police sur google FONTS */ 
+     font-style: ; /*changer style d'ecriteur italyc/ oblique*/
+     font-size: ;  /*pour changer la taille*/ /**/
+     font-weight: ;/*pour changer l'epésseur (en gras ou en fin)  normla/ 100 / 400*//**/
+
+     
+
+     
+     
+
 }
 
 h1{ 
     color: red;
     font-size: 30px;
     font-style: italic;
+    /*mise en forme texte */
+    text-align: center ;  /* centre et rigt afin de bouger le text */
+    text-transform: uppercase; 
 }
 h2,h3{ 
     
     font-size: 15px;
+
+    /*mise en forme texte */
+    text-align: right ;  /* centre et rigt*/
+    text-transform:  lowercase; /* capitalise/ lowercase/ uppercase*/
+
     
 }
- #p1 {color: aqua;}
- .p1 {color:red;}
+ #p1 {color: rgb(255, 55, 0); }
+ .p1 {color:red; }
+ 
 
 
- /*cibler une potion de texte avec div et span*/
+ /*cibler une poRtion de texte avec div et span*/
  .para {
     background-color: green;
     font-weight: 100px;
+    font-family: "century Gothic", Verdana, Geneva, Tahoma, sans-serif;
+    text-transform:  capitalize; /* capitelise/ lowercase/ uppercase (miniscule/ majuscule/ les premieres lettre en MAJ)*/
+
+ }
+.a{
+    text-transform:uppercase;
+  }
+.b{
+    text-transform: lowercase;
 }
+.c{
+    text-transform: capitalize;
+}
+
+.d{
+    text-decoration: underline ;
+}
+
+/* supprimer le tri de selignement en ciblant le selecteur a pas le paragraphe*/
+a {
+    text-decoration: none ; /* POUR SOULIGNé : LES VALEURS QUE PEUT PRENDRE : undreline/ overline/ line-through/ none */
+}
+
+.p8{
+    text-decoration: underline ;
+    text-indent: -100px; /*  bouger à droite */
+    
+}
+.h{
+    text-decoration: overline  ;
+    text-indent: 100px; /*  bouger à gauche */
+    
+}
+.i{
+    text-decoration: line-through  ;
+    text-indent: 60%;
+}
+.g{
+    text-shadow: -10px 5px 3px ; /* c'est pour l'ombre de text*/ 
+}
+
