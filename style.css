@@ -83,4 +83,73 @@ a {
 .g{
     text-shadow: -10px 5px 3px ; /* c'est pour l'ombre de text*/ 
 }
+/*-----------------line-higth(pour separer deux lines paragraphe)/ lettre spacing (laisser les espaces entre les lettres)-----------------*/
+#a1{
+line-height: 10px;
+letter-spacing: 2px;
+}
 
+#a2{
+line-height: 35px;
+letter-spacing: -30px;
+text-indent: 400px;
+}
+
+/*------------------modéle des boite en css : pour la mise en page des pages web (concepete centarele) => padding/border/margin----------------*/
+
+
+.div1{
+    text-indent:300px;
+    width: 800px;
+    background-color: chartreuse;
+    padding: 20px  ;
+    border: 20px solid red;
+    margin: 50px ;
+}
+
+
+
+.div2{
+
+    width: 700px;
+    height: 300px;
+    background-color: blue;
+    border-bottom: 15px inset rgb(0, 255, 4);/*episseur, style, coleur => style des border (solid/ dotted/ dashet/ double/ groove, rideg,inset,outset)  */ ;
+}
+
+.a3{
+   width: 600px;
+   height: 100px;
+   padding:0px;
+   border-bottom: 10px ridge red;
+   border-left: 5px groove red ;
+   border-right: 15px double red;
+   border-top: 15px inset rgb(0, 255, 4);
+   
+   background-color: brown;
+
+}
+
+.div3{
+
+    width: 700px;
+    height: 300px;
+    background-color: blue;
+    border: 15px double red; /*episseur, style, coleur => style des border (solid/ dotted/ dashet/ double/ groove, rideg,inset,outset)  */ ;
+    border-radius: 20px;
+}
+
+.a4{
+   width: 600px;
+   height: 100px;
+   background-color: brown;
+   padding: 10px;
+   border-style: solid;
+   border-color: rgb(43, 226, 55);
+   border-top-left-radius: 10px;
+   border-bottom-left-radius: 15px;
+   border-bottom-right-radius: 15px;
+   
+   
+
+}
