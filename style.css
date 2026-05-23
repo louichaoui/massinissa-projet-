@@ -4,19 +4,22 @@ body {
     background-color:bisque;
     margin: 50px;
     /*font-family: "century Gothic", Verdana, Geneva, Tahoma, sans-serif; => pour changer la police que le navigateur supporte 
-     *on peut trouver un exemple de police sur google FONTS */ 
-     font-style: ; /*changer style d'ecriteur italyc/ oblique*/
-     font-size: ;  /*pour changer la taille*/ /**/
+     *on peut trouver un exemple de police sur google FONTS 
+     font-style: ; /*changer style d'ecriteur italyc/ oblique
+     font-size: ;  /*pour changer la taille
      font-weight: ;/*pour changer l'epésseur (en gras ou en fin)  normla/ 100 / 400*//**/
 
+     background-image: url(massi.png.png);
+     background-repeat:no-repeat;
+     background-size: 1390px auto;
+     background-attachment: ;
      
-
      
-     
+        
 
 }
 
-h1{ 
+#h1{ 
     color: red;
     font-size: 30px;
     font-style: italic;
@@ -152,4 +155,235 @@ text-indent: 400px;
    
    
 
+}
+
+/* on peut untiliser le sufix (top-reigth, top-left, top, botton pour désigné haut droit, haut gauche, haut, bas) est ca c'est aplicable pour marging, border, padding*/
+.div4{
+
+    width: 500px;
+    height: 500px;
+    background-color: blue;
+    margin: 50px auto;
+
+}
+
+.a5{
+   width: 200px;
+   height: 200px;
+   background-color: brown;
+   padding-top: 200px;
+   padding-right: 10px;
+   margin: 10px 50px 10px 60px ;
+
+}
+
+/*----------------- la commande box-shadow pour le reflet ----------------*/
+
+.div5{
+
+    width: 500px;
+    height: 500px;
+    background-color: blue;
+    border: 10px double red;
+    box-shadow: 10px 10px 15px black; /*gauche(doit avec une valeur -),  bas (haut avec une valeur -), spectre  */
+
+}
+
+.a6{
+   width: 200px;
+   height: 200px;
+   background-color: brown;
+   padding-top: 200px;
+   padding-right: 10px;
+   box-shadow: 5px -7px 9px black inset; /*inset=> pour que le reflet soint en exterieure*/
+   margin: 10px auto;
+   
+
+}
+
+/*------------------------display (block, inline, blockinline)---------------*/
+
+.a7{ 
+    border: 1px solid black;
+    display: inline-block;
+    width: 60%;
+}
+.a8{ 
+    border: 1px solid black; /* melange entre le bloque(il prend toute la ligne et inline qui (prend juste la place occupée par le text )) */
+    display: inline-block; 
+    width: 30%;
+}
+
+h5{
+    display: inline; /* donner la valeur "none"c'est pour ne pas affiché l'élément*/
+    border: 1px solid red;
+}
+/*-----*/
+/*=>
+span{ 
+    border: 1px solid black; => span c'est pour encadré un mot bien préssis/ bloque revenir à la ligne
+    display: block;
+}*/
+
+/*-----------------------------------------------------------------------------------------------------*/
+.div7{
+    background-color: olivedrab;
+    width: 500px;
+    height: 500px; 
+    
+}
+
+.carre1{ 
+    position: relative;
+
+    background-color: red;
+    width: 100px;
+    height: 100px;
+    text-align: center;
+    line-height:100px;
+    z-index:100;
+    
+} 
+.carre2{ 
+    position: relative;
+    bottom: 5%;
+    background-color: yellow;
+    width: 100px;
+    height: 100px; 
+    text-align: center;
+    line-height:100px;
+    z-index: 1000;
+    
+    
+} 
+.carre3{ 
+    background-color: brown;
+    width: 100px;
+    height: 100px;
+    text-align: center;
+    line-height:100px;
+    position: relative;
+    left:60px;
+    bottom: 150px;
+    z-index: 3000;
+   
+    
+} 
+
+#titrefixe {
+    position: static;
+    top: 0px;
+    font-size: large;
+    text-transform: capitalize;
+    color: blueviolet;
+    text-decoration:underline;
+    
+
+}
+
+
+/*-----*/
+/*------------------------------------------------------------------------------*/
+
+
+.div8{
+    background-color: olivedrab;
+    position: relative;
+    width: 500px ;
+    height: 500px;
+    
+    
+
+}
+
+.a11{
+    position: absolute;
+    bottom: 0px;
+    right:0px;
+}
+
+.a10{
+    position:absolute;
+    top: 0px;
+    right: 0px;
+    
+}
+ 
+
+#titreavantdiv{
+    position: fixed;
+    bottom: 0px;
+    right: 0px;
+    font-size: large;
+    text-transform: capitalize;
+    color: blueviolet;
+    text-decoration:underline;
+    
+
+}
+
+/*-----*/
+/*------------------------------------------------------------------------------*/
+
+
+.div9{
+    background-color: olivedrab;
+    width: 600px ;
+    height: 300px;
+    float:right;
+    clear: left; /*au bien claire both si tu ne veux pas que le div et titre soit cote à cote => decaler */
+    
+    
+
+}
+
+.a11{
+    float: right;
+    
+}
+.a12{
+    float: right; /*Pour notralisé mon fleat rigth son élément pranet*/
+    margin-top: 50px;
+}
+ 
+
+#titrefloat{
+    
+    font-size: large;
+    text-transform: capitalize;
+    color: blueviolet;
+    text-decoration:underline;
+    float: left;
+    
+
+}
+.scrol{
+    background-color: blue;
+    width: 200px;
+    height: 100px;
+    overflow: scroll; /*c'est pour rendre un élement scrolable au bien supprimer ce qui déborde*/
+    text-align: center;
+}
+
+
+/*----------------------------------Dégrader----------------------------------------------------*/
+
+.div10{
+
+    float: right;
+    height: 150px ;
+    width: 400px;
+
+    background: linear-gradient(to top, red, yellow, orange,blue);
+}
+
+/*-----------------------------------dégrader radial ---------------------------------------------------*/
+.div11{
+    float: left;
+    background: radial-gradient(red, yellow, orange,blue);
+    display: block;
+    border: 1px solid red ;
+    height: 150px ;
+    width: 400px;;
+    
 }
