@@ -14,7 +14,7 @@
    <p> va pointer sur la page en desous <a href="#massi">ici</a></p>
    <p> Bine venue sur le site offeciel de Mr louichaoui massinissa ingenieur en <strong> <mark>élécomunication systéme embarqué et devloppeur web</mark></strong> </p>
    <p>Je suis <span style="background-color: #b2ff59;">développeur full stack</span>.</p>
-   <img src="https://tse1.explicit.bing.net/th/id/OIP.dVf17rsnuSzBBik0tsvbfgAAAA?rs=1&pid=ImgDetMain&o=7&rm=3" alt="PHOTO DE MASSINISSA LOUICHAOUI">
+   <img src="https://tse1.explicit.bing.net/th/id/OIP.dVf17rsnuSzBBik0tsvbfgAAAA?cb=thfc1falcon&rs=1&pid=ImgDetMain&o=7&rm=3" id="toto" alt="PHOTO DE MASSINISSA LOUICHAOUI">
    <br><br>
    <p> vésiter mon site linkdeen en cliquant <a href="https://fr.linkedin.com/in/massinissa-louichaoui-107b271ba" target="_blank"> ici</a> </p>
 <!--    ------------------------------------------------------------------------- -->
@@ -54,24 +54,24 @@
 
 
 
-
-<!--    -----------------------------          crier un lien entre les page -->
-
+<br>
+--    -----------------------------          crier un lien entre les page -->
+<br>
 
 <h2 id="massi"> t'es pointer ici</h2>
-
-<!--  -------------------------envoyer un email ---------------------------------- -->
+<br><br>
+--  -------------------------envoyer un email ---------------------------------- -->
 
 <p> Contactez moi par <a href="mailto:massilouichaoui.hm@gmail.com">mail</a></p>
-
-<!--  -------------------------télécharger un fichier ---------------------------------- -->
-
+<br><br>
+--  -------------------------télécharger un fichier ---------------------------------- -->
+<
 <p>Télécharger mon cour <a href="cour-rxvalid.pdf" target="_blank">ici</a></p>
-
-<!--  -------------------------&nbsp => permet de faire l'ispace entre les mots  ---------------------------------- -->
-<!--  -------------------------les élément type block il prennent tout l'espace (exp : p/ h/ form/div/ ul)) ---------------------------------- -->
-
-<!--  -------------------------les élément type line il prennent que la plece necessaire (exp : a/ strong/ span..) ---------------------------------- -->
+<br><br>
+<!-------------------------&nbsp => permet de faire l'ispace entre les mots  ---------------------------------- -->
+===> les élément type block il prennent tout l'espace (exp : p/ h/ form/div/ ul)) ---------------------------------- -->
+<br>
+==>les élément type line il prennent que la plece necessaire (exp : a/ strong/ span..) ---------------------------------- -->
 
 <h3> div et spam</h3>
 <div class="para">
@@ -272,10 +272,458 @@
 
 <br><br><br><br><br> <br><br><br><br><br>
 
-------------------  ------
+------------------ Creer un tableau  ------
 
+<table>
+    <h1>LES TABLEUX</h1>
+    <tr class="impaire">
+        <td>Nom</td>
+        <td>Prénom</td>
+        <td>Age</td>
+    </tr>
+    <tr class="paire">
+        <td>LOUICHAOUI</td>
+        <td>MASSINISSA</td>
+        <td>31</td>
+    </tr>
+    <tr class="impaire">
+        <td>Hanane</td>
+        <td>meziane</td>
+        <td>30</td>
+    </tr>
+
+</table>
 
 <br><br><br><br><br>
+------------------ Creer LEE en téte d'un tableau avec th à la place de td  ------
+
+<table>
+    <h1>En téte TABLEUX</h1>
+    <tr class="impaire">
+        <th>Nom</th>
+        <th>Prénom</th>
+        <th>Age</th>
+    </tr>
+    <tr class="paire">
+        <td>LOUICHAOUI</td>
+        <td>MASSINISSA</td>
+        <td>31</td>
+    </tr>
+    <tr class="impaire">
+        <td>Hanane</td>
+        <td>meziane</td>
+        <td>30</td>
+    </tr>
+
+</table>
+<br><br><br><br><br>
+-------------------------thead/ tbody/tfoot commande---------------------------
+<table>
+    <thead> <!--c'est pour la partrie en téte d'un tableau-->
+        <tr>
+            <th>mois</th>
+            <th>deponse</th>
+        </tr>
+    </thead>
+    <tfoot> <!--c'est pour la derniere ligne-->
+      <tr>
+        <td>somme</td>
+        <td>1500</td>
+
+      </tr>
+
+    </tfoot>
+    <tbody> <!--c'est pour toutes les ligne de tableau-->
+       <tr>
+        <td>Janvier</td>
+        <td>450$</td>
+       </tr>
+        <tr>
+        <td>février</td>
+        <td>550$</td>
+       </tr>
+        <tr>
+        <td>mars</td>
+        <td>500$</td>
+       </tr>
+
+    </tbody>
+
+
+</table>
+
+<br><br><br><br><br>
+-------------------------fusion des cellules (colspan) et ajouter une légende à un tableau---------------------------
+<br><br><br><br><br>
+<table>
+    <h1>Fusion des cellules dans le TABLEUX</h1>
+    <tr >
+        <th colspan="3">Prénom</th>
+        <th colspan="2">Adresse émail</th>
+       
+    </tr>
+    <tr >
+        <td colspan="2">LOUICHAOUI</td>
+        <td>Amazigh</td>
+        <td colspan="2">massilouichaoui.hm@gmail.com</td>
+        
+        
+    </tr>
+    <tr>
+        <td >Hanane</td>
+        <td>Noure</td>
+        <td>Amelia</td>
+        <td>mezianehanane06@gmail.com</td>
+        <td>mezianehanane@gmail.com</td>
+        
+    </tr>
+
+</table>
+<br><br><br><br><br>
+-------------------------fusion des lignes (rowlspan) et ajouter une légende à un tableau avec (coption)---------------------------
+<br><br>
+ <h1>Fusion des cellules dans le TABLEUX</h1>
+<table>
+    <caption>titre du tableau</caption>
+    <tr >
+        <th >Prénom</th>
+        <th>Adresse émail</th>
+       
+    </tr>
+    <tr >
+        <td>LOUICHAOUI</td>
+        <td>massilouichaoui.hm@gmail.com</td>
+        
+        
+    </tr>
+    <tr>
+        <td rowspan="2">Pierre</td>
+        <td>pirre@gmail.com</td>
+        
+    </tr>
+    <tr> 
+        <td>mezianehanane@gmail.com</td>
+        
+    </tr>
+
+</table>
+
+<br><br><br><br><br>
+-------------------------Div et p est de type bloque reviens sur la line/ on peut utliser "display: block" aubien  float : left suivi d'un clear:left---------------------------
+<br><br>
+
+<div> <h1>redimontionner mon image</h1><p><img src="massi2.jpg" alt="photo de massinissa"></p> <p><img src="massi2.jpg" alt="photo de massinissa"></p></div>
+<br><br><br><br><br>
+-------------------------faire un cadre pour une photo ---------------------------
+<br><br>
+
+<div> 
+    <h1>redimontionner mon image</h1>
+    <p class="cadre"><img src="massi.png.png" alt="photo de massinissa"></p>
+    
+</div>
+<br><br><br><br><br>
+-------------------------Audio MP3---------------------------
+<br><br>
+
+<div> 
+    <h1>Media</h1>
+     <audio controls= "controls" oop="loop" utoplay="autoplay">
+        <source src="son.mp3">
+    </audio>
+     
+    
+</div>
+
+<br><br><br><br><br>
+-------------------------Audio MP3---------------------------
+<br><br>
+
+<div> 
+    <h1>Vidéos</h1>
+    <video controls="controls" poster="Capture.png"> 
+    <source src="vidéo.mp4"> 
+   </video>
+   <br>
+       il est temps de mettre  à jour votre navigateur
+    
+</div>
+
+<br><br><br><br><br>
+-------------------------intégration est symontic---------------------------
+<br><br>
+
+<div> 
+    <iframe width="560" height="315" src="https://www.youtube.com/embed/vfxfjiLoq6k?si=YjvKsejWAj7JNd4y" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+   <br>
+      video sur le net
+    
+</div>
+
+<br><br><br><br><br>
+-------------------------short hand et log hand---------------------------
+<br><br>
+
+<div> 
+    <h1 class="font"> les commande qui commance par :font-...</h1>
+    <p class="font1">un paragraphe</p>
+</div>
+
+-------------------------sellecteurs avancée CSS---------------------------
+<br><br>
+
+<div> 
+    <h1>je suis un titre1</h1>
+    <p>je suis un paragraphe</p> 
+</div>
+<p> je suis le paragraphe ciblé en bleu </p>
+<div></div>
+<p> je suis le paragraphe2 ciblé en bleu </p>
+<br><br>
+
+
+-------------------------d'attribu---------------------------
+<br><br>
+
+<div class="attribu"> 
+    <h1>je suis un titre1</h1>
+    <p>je suis un paragraphe</p> 
+</div>
+<p> je suis le paragraphe ciblé en bleu </p>
+<div class="attribu"> <p>je suis un test</p> <h1>sellecteur attribu</h1></div>
+<p> je suis le paragraphe2 ciblé en bleu </p>
+<br><br>
+
+/*-------------------------------------------------------------------------------pseudo class------------------------*/
+
+<div>
+    <h1 class="v">je suis un titreoo</h1>
+    <p>je suis un paragraphe</p>
+    <p>un lien vers mon site <a href="http://pierre-giraud.com">ici</a></p>
+</div>
+<div>
+    <p>P1</p>
+    <p>P2</p>
+    <p>P3</p>
+</div>
+<p>text en dehors le div</p>
+
+<br><br><br><br>
+/*pseudo element CSS ---------------------------(fisrt letter/ first line)----------------------------------------------------------------*/
+<div>
+    <p class="P1">Payeauzeazey1</p>
+    <P class="P2">P2jldjadajdajajbr <br>kqjdjdzijbr <br>jdkajdozajzdej  <br></P>
+    <P class="P3">P3</P>
+</div>
+<p>je suis un paragraphe</p>
+
+<br><br><br><br>
+/*--------------------------------piocher une icone sur une photo--------------------------------*/
+<br><br>
+
+
+ <h1>voici mes réseaux socieux</h1>
+ 
+ <a href="https://fr-fr.facebook.com/" id="FA" target="_blank"></a>
+ <a href="https://fr.linkedin.com/" id="LIN" target="_blank"></a>
+ <a href="https://www.youtube.com/" id="YOU" target="_blank"></a>
+
+
+<br><br><br><br><br><br><br><br><br><br><br><br><br>
+/*--------------------------------les transitions CSS--------------------------------*/
+<br><br>
+
+<h1> CSS avancé</h1>
+<div class="transition">
+<p>je suis un paragraphe test1</p>
+<p>je suis un paragraphe test2</p>
+<p>je suis un paragraphe test3</p>
+</div>
+
+<br><br><br><br><br>
+/*--------------------------------animation CSS--------------------------------*/
+<br><br>
+
+<h1> CSS avancé</h1>
+<div class="animation">
+<p>je suis un paragraphe test1</p>
+<p>je suis un paragraphe test2</p>
+<p>je suis un paragraphe test3</p>
+</div>
+
+<br><br><br><br><br><br><br>
+/*--------------------------------formulaire d'inscription(pour traiter les opirations envoyées par le client )--------------------------------*/
+
+<h1> les formulaires </h1>
+<form method="post" action="traitement.php">
+
+    <label for="nom"> Entrez votre nom</label>
+    <input type="text" name="nom" id="nom"> <br>
+     
+    <label for="prénom"> Entrer un text</label>
+    <textarea name="text" id="prénom"></textarea> <br>
+
+    <label for="password"> Entrez un password</label>
+    <input type="password" name="password" id="password"> <br>
+
+    <label for="date"> entrez la date</label> 
+    <input type="date" name="date" id="date"> <br>
+
+    <label for="mail"> Entrez ton mail</label> 
+    <input type="email" nom="mail" id="mail"> <br>
+
+    Homme au bien femme ? <br>
+    <input type="radio" name="sexe" value="homme" id="homme">
+    <label for="homme">Une Homme</label> <br>
+    <input type="radio" name="sexe" value="femme" id="femme">
+    <label for="femme">Une Femme</label> <br>
+    
+    Majeur au bien Mineur ? <br>
+    <input type="radio" name="age" value="mineur" id="">
+    <label for="mineur">Mineur</label> <br>
+    <input type="radio" name="age" value="majaure">
+    <label for="femme">Majaur</label> <br>
+
+
+    quel est ton sport préféré ? <br>
+    <input type="checkbox" name="sport" value="Natation" id="Natation">
+    <label for="natation">Natation</label> <br>
+    <input type="checkbox" name="sport" value="Football" id="Football">
+    <label for="Fottball">Football</label> <br>
+    <input type="checkbox" name="sport" value="Vélo" id="Vélo">
+    <label for="Vélo">Vélo</label> <br><br>
+
+    Liste dérolante des pays <br>
+    <select name="pays" id="nom">
+        <option value="France">France</option>
+        <option value="Suisse">Suisse</option>
+        <option value="algerie">Algerie</option>
+        <option value="maroc">Maroc</option>
+        <option value="canada">Canada</option>
+        <option value="USA">USA</option>
+
+    </select> <br><br>
+
+
+    Liste dérolante avec section <br>
+
+    <select name="pays" id="nom">
+        <optgroup label="Europe">
+        <option value="France">France</option>
+        <option value="Suisse">Suisse</option>
+        </optgroup>
+        <optgroup label="Afrique">
+        <option value="algerie">Algerie</option>
+        <option value="maroc">Maroc</option>
+        </optgroup>
+        <optgroup label="Amérique">
+        <option value="canada">Canada</option>
+        <option value="USA">USA</option>
+        </optgroup>
+
+    </select> <br><br>
+
+    <input type= "submit" value="Envoyer" > 
+
+</form>
+
+<br><br><br><br><br><br><br>
+/*-------------------------------- ameliorer un formulaire avec des attributs (autofocus/ autocoimpléte/ min max/ chacked => Prés cocher/ required =>la saisi est obligatoire/ placeholder=> l'ecriture par défaut dans le champ à saisi) ---------------------------------------
+
+<form method="post" action="traitement.php">
+<label for="prenom">Un prénom</label>
+<input type="text" name="" id="prenom" autocomplete="on"  required="required" placeholder="Ex: LOUICHAOUI"> <br>
+
+<label for="nom">Un nom</label>
+<input type="text" name="nom" id="nom" autocomplete="on" autofocus="autofocus" required="required" placeholder="Ex: Massi"> <br>
+
+<label for="choix"> choisissez un numéro entre 1 et 10</label>
+<input type="number" name="choix" id="choix" min="0" max="10"> <br>
+
+<select name="pays" id="nom">
+        <option value="France">France</option>
+        <option value="Suisse">Suisse</option>
+        <option value="algerie" selected="selected">Algerie</option>
+        <option value="maroc">Maroc</option>
+        <option value="canada">Canada</option>
+        <option value="USA">USA</option>
+
+</select><br>
+
+    quel est ton sport préféré ? <br>
+    <input type="checkbox" name="sport" value="Natation" id="Natation" checked="chacked">
+    <label for="natation">Natation</label> <br>
+    <input type="checkbox" name="sport" value="Football" id="Football">
+    <label for="Fottball">Football</label> <br>
+    <input type="checkbox" name="sport" value="Vélo" id="Vélo" checked="checked">
+    <label for="Vélo">Vélo</label> 
+
+<input type="submit" value="Send">
+
+</form>
+
+
+<br><br><br><br><br><br><br>
+/*-------------------------------- mise en forme de mon formulaire (Fieldset/ légend) ---------------------------------------
+
+
+<form method="post" action="traitement.php">
+
+  <fieldset id="section1">
+      <legend>Informations Client</legend>
+
+         <label for="prenom">Entrez votre prénom</label>
+         <input type="text" name="prenom" id="prenom" placeholder="Ex: MASSINISSA" required="required"><br>
+
+         <label for="nom"> entrer votre nom</label>
+         <input type="text" name="nom" id="nam" placeholder="Ex: LOUICHAOUI"> <br><br>
+   </fieldset>
+ 
+
+    <fieldset id="section2">
+     <legend>Vos loisirs </legend>
+       C'est quoi vontre loisir ? <br>
+        <input type="checkbox" name="Sport" id="sport">
+        <label for="Sport"> sport</label>
+        <input type="checkbox" name="licture" id="licture">
+        <label for="licture"> licture</label>
+        <input type="checkbox" name="Dessin" id="Dessin">
+        <label for="Dessin"> Dessin</label>
+        
+    </fieldset>
+
+<input type="submit" value="Send">
+
+ </form>
+
+
+<br><br><br><br><br><br><br><br><br>
+/*-------------------------------- Régles CSS @Media ---------------------------------------
+
+   <h1 class="media">Régles CSS @Media</h1>
+
+    <div id="div1">
+         <p>je suis le paragraphe du div1</p>
+    </div>
+    
+    <div id="div2">
+        <p>je suis le paragraphe du div2</p>
+    </div>
+     
+    <div id="div3">
+         <p>je suis le paragraphe du div3</p>
+    </div>
+    
+    <div id="fotter">
+         <p>je suis le paragraphe du fotter</p>
+    </div>
+    
+
+
+
+
+
+
 
 
 
